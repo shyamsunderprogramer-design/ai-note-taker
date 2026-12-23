@@ -16,7 +16,7 @@
     "@react-navigation/bottom-tabs": "^6.5.0",
     "@react-navigation/stack": "^6.3.0",
     "@react-native-async-storage/async-storage": "^1.21.0",
-    "axios": "^1.6.0",
+    "axios": "^1.21.0",
     "react-native-vector-icons": "^10.0.0",
     "react-native-push-notification": "^8.1.1",
     "react-native-audio-recorder-player": "^3.6.4",
